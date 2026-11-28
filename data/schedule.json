@@ -1,6 +1,6 @@
 {
   "source": "https://ssprodst.blob.core.windows.net/calendars/481/113342.ics",
-  "updated": "2026-11-28T07:44:38.457979+00:00",
+  "updated": "2026-11-28T19:58:48.785100+00:00",
   "events": [
     {
       "start": "2026-07-15T19:00:00",
@@ -559,6 +559,46 @@
       "end": "2026-11-23T21:00:00",
       "title": "CANCELLED - U17G_09/10G GA Aspire - practice",
       "location": "J.C. Handly Sports Complex  3042 South Kings Avenue, Brandon, FL 33511",
+      "description": "Arrival: 15 minutes in advance ",
+      "url": ""
+    },
+    {
+      "start": "2026-12-02T19:30:00",
+      "end": "2026-12-02T21:00:00",
+      "title": "U17G_09/10G GA Aspire - Team Practice",
+      "location": "J.C. Handly Sports Complex  3042 South Kings Avenue, Brandon, FL 33511",
+      "description": "Arrival: 15 minutes in advance ",
+      "url": ""
+    },
+    {
+      "start": "2026-12-09T19:30:00",
+      "end": "2026-12-09T21:00:00",
+      "title": "U17G_09/10G GA Aspire - Team Practice",
+      "location": "JC Handly Sports Complex  3104 South Kings Avenue, Brandon, FL 33511",
+      "description": "Arrival: 15 minutes in advance ",
+      "url": ""
+    },
+    {
+      "start": "2026-12-16T19:30:00",
+      "end": "2026-12-16T21:00:00",
+      "title": "U17G_09/10G GA Aspire - Team Practice",
+      "location": "JC Handly Sports Complex  3104 South Kings Avenue, Brandon, FL 33511",
+      "description": "Arrival: 15 minutes in advance ",
+      "url": ""
+    },
+    {
+      "start": "2026-12-23T19:30:00",
+      "end": "2026-12-23T21:00:00",
+      "title": "U17G_09/10G GA Aspire - Team Practice",
+      "location": "JC Handly Sports Complex  3104 South Kings Avenue, Brandon, FL 33511",
+      "description": "Arrival: 15 minutes in advance ",
+      "url": ""
+    },
+    {
+      "start": "2026-12-30T19:30:00",
+      "end": "2026-12-30T21:00:00",
+      "title": "U17G_09/10G GA Aspire - Team Practice",
+      "location": "JC Handly Sports Complex  3104 South Kings Avenue, Brandon, FL 33511",
       "description": "Arrival: 15 minutes in advance ",
       "url": ""
     },
