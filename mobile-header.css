@@ -165,3 +165,13 @@
   .interior-ref-nav nav .mobile-home-link{font-size:10px!important;padding:8px 4px!important}
 }
 
+
+/* Keep only one Home target and make film links readable on cream. */
+@media(min-width:901px){
+ body header.interior-ref-nav nav a.mobile-home-link:not(.recruit-nav){display:none!important}
+ body.schedule-page .schedule-hero h1 em{margin-left:.2em}
+}
+body.schedule-page main .schedule-hero>p:not(.kicker),
+body.film-page main .film-external-actions a{color:#123651!important;opacity:1!important}
+body.film-page main .film-external-actions{flex-wrap:wrap;gap:8px 18px}
+body.film-page main .film-external-actions a,body.film-page main .film-game-details a{font-size:12px!important;text-decoration:underline!important;text-underline-offset:3px}
