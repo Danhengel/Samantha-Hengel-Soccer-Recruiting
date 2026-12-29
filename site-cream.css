@@ -5,8 +5,8 @@
   background-color: #faf5ed;
   --site-cream: linear-gradient(180deg, #faf5ed 0%, #f3e8da 24%, #eee0cf 52%, #f5ecdf 78%, #faf5ed 100%);
 }
-html:root body,
-html:root body > main {
+html:root[lang] body,
+html:root[lang] body > main {
   background: #faf5ed var(--site-cream) !important;
   color: #071d33;
 }
