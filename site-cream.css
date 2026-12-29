@@ -1,0 +1,27 @@
+/* Shared page canvas. Keep photos, controls and match cards independent. */
+:root {
+  color-scheme: light;
+  color-scheme: only light;
+  background-color: #faf5ed;
+  --site-cream: linear-gradient(180deg, #faf5ed 0%, #f3e8da 24%, #eee0cf 52%, #f5ecdf 78%, #faf5ed 100%);
+}
+html:root body,
+html:root body > main {
+  background: #faf5ed var(--site-cream) !important;
+  color: #071d33;
+}
+html:root body > main > :is(.profile-feature, .academic-photo-hero, .schedule-hero, .schedule-layout, .coach-quick-hero, .coach-resource-grid, .coach-references, .film-hero) {
+  background: transparent !important;
+}
+html:root body .ref-nav,
+html:root body .recruiting-footer {
+  background: #faf5ed !important;
+}
+/* Retain the home field photograph as a subtle layer over cream. */
+html:root .ref-home .ref-shell::before {
+  background-image: url("assets/IMG_0384.jpg");
+  opacity: .09;
+}
+html:root .ref-home .ref-shell::after {
+  background: linear-gradient(90deg, rgba(250,245,237,.62), transparent 72%);
+}
